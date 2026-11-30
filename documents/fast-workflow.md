@@ -7,7 +7,7 @@
 
 The Sun
 
-Mars
+Mars - need to completely recopy from Openstax
 
 2. Chapter structure and pages
   - go over content of pages and delete or relocate extra, rearrange order
