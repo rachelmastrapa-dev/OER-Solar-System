@@ -6,31 +6,34 @@
 - need geo
 
 The Sun
-Earth  - Geology Earle
-  - copying into geology in Earth, need to check the text for attributions in ASTR 4 and then cut heavily
-Mars
 
-Sun - copy from ASTR 10
+Mars
 
 2. Chapter structure and pages
   - go over content of pages and delete or relocate extra, rearrange order
   - Delete extra matrerial & notes 
   - leave manual attributions until after pasting material
+
+
 3. Copy in material from sources 
   - copy in key terms
   - go through material and paste where useful 
   - check auto -attributions
 4. TOC - Check for summaries and remove 
 
+Earth (Geology Earle)
 
 5. remove blue highlights
 6. Figures title and () 
 7. Change numbering and titles of exercises and examples
+
+
 8. Commit Changes in Conductor
 9. Ready for export
 Uranus and Neptune 
 Small Bodies 
 Exoplanets
+Sun
 
 
 - add new figures 
