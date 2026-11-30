@@ -34,6 +34,7 @@ Uranus and Neptune
 Small Bodies 
 Exoplanets
 Sun
+Mars
 
 
 - add new figures 
