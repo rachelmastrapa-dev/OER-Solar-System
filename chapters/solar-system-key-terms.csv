@@ -51,6 +51,7 @@ coronal hole,a region in the Sun’s outer atmosphere that appears darker becaus
 coronal mass ejection (CME),a solar flare in which immense quantities of coronal material—mainly protons and electrons—are ejected at high speeds 500–1000 kilometers per second into interplanetary space
 cosmic rays,atomic nuclei, mostly protons, and electrons that are observed to strike Earth's atmosphere with very high energies
 cosmological principle,the assumption that, on the large scale, the universe at any given time is the same everywhere—isotropic and homogeneous
+crater,a bowl-shaped structure that can be created by volcanism or an explosive impact; one of the main geologic structures on solid Solar System surfaces
 dark energy,an energy that is causing the expansion of the universe to accelerate; the source of this energy is not yet understood
 dark matter halo,the mass in the Milky Way that extends well beyond the boundary of the luminous stars to a distance of at least 200,000 light-years from the center of the Galaxy; although we deduce its existence from its gravity, the composition of this matter remains a mystery
 declination,the angular distance north or south of the celestial equator
@@ -93,7 +94,6 @@ expanding universe,the increase in distance between gravitationally unbound part
 extremophile,an organism (usually a microbe) that tolerates or even thrives under conditions that most of the life around us would consider hostile, such as very high or low temperature or acidity
 eyepiece,magnifying lens used to view the image produced by the objective lens or primary mirror of a telescope
 falsifiable,able to be disproven by experimental results
-
 filter,a type of window that absorbs certain colors of light while allowing others to pass through
 fission,breaking up of heavier atomic nuclei into lighter ones
 flyby,a spacecraft mission that flies past its target object
@@ -383,7 +383,7 @@ crust,the outer layer of a differentiated, solid object, such as a plate or moon
 mantle,a layer in a differentiated object that is between the crust and the core consisting of materials of intermediate density, more dense than the crust and less dense than the core; on Earth it is dominated by iron and magnesium rich silicate minerals and extends for about 2900 km from the base of the crust to the top of the core
 core,the central part of a differentiated, solid object, such as a planet or moon, consists of highest density material; on Earth the iron-nickel metallic layer extending from a depth of 2900 km to the center
 seismology,the study of seismic waves passing through the interior of a planet
-convergent boundary,a plate boundary at which the two plates are moving towards each other
+convergent,a plate boundary at which the two plates are moving towards each other
 divergent,a plate boundary at which the two plates are moving towards away from each other
 transform,a boundary between two plates that are moving horizontally with respect to each other
 hot spot, the surface area of volcanism and high heat flow above a mantle plume
@@ -397,7 +397,7 @@ shield volcano,a low-profile volcano formed primarily from eruptions of low-visc
 volcano,a place where molten material from a planet’s interior erupts on its surface building a mountain-like structure
 sea-floor spreading,the formation of new oceanic crust by volcanism at a divergent plate boundary
 subduction zone,the sloping region along which a tectonic plate descends into the mantle beneath another plate
-rift-zone,divergent plate boundaries where volcanic activity forms new plate material; on Earth this can occur on continents or below the ocean
+rift zone,divergent plate boundaries where volcanic activity forms new plate material; on Earth this can occur on continents or below the ocean
 lithosphere,the rigid outer part of the Earth, including the crust and the mantle down to a depth of about 100 kilometres
 mafic,silica poor (<45% SiO2) in the context of magma or igneous rock, leads to lower viscosity lava or magma
 felsic,silica rich (>65% SiO2) in the context of magma or igneous rock, leads to higher viscosity lava or magma
