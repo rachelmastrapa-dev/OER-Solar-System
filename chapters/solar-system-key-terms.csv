@@ -15,7 +15,6 @@ astronomical unit AU,the unit of length defined as the average distance between 
 atomic number,the number of protons in an atom, Z
 aurora,light radiated by atoms and ions in the ionosphere excited by charged particles from the Sun, mostly seen in the magnetic polar regions
 bar,a unit of pressure equal to a force of 100,000 Newtons acting on a surface area of 1 square meter; the average pressure of Earth’s atmosphere at sea level is 1.013 bars
-basalt,igneous rock produced by the cooling of low-silica, low-viscoity lava; makes up most of Earth’s oceanic crust and is found on other planets that have experienced extensive volcanic activity
 binary stars,two stars that revolve about each other
 biomarker,evidence of the presence of life, especially a global indication of life on a planet that could be detected remotely (such as an unusual atmospheric composition)
 black hole,a region in spacetime where gravity is so strong that nothing—not even light—can escape
@@ -46,14 +45,13 @@ continuous spectrum,an uninterrupted distribution of colors according to wavelen
 control,a part of an experiment that does not change during the experiment
 convection,movement caused within a gas or liquid by the tendency of hotter, and therefore less dense material, to rise and colder, denser material to sink under the influence of gravity, which consequently results in transfer of heat
 convection current,in an atmosphere, air that flows due to heat or cold, usually in vertical movement with hot air rising and cool air sinking
-core,the central part of a differentiated, solid object, such as a planet or moon; consists of higher density material
 corona (Sun),the outer hot atmosphere of the Sun
 corona (Venus),structures unique to Venus that may be caused by plumes of rising material from the mantle and are characterized by their circular shape and tectonic deformation of their surrounding areas
 coronal hole,a region in the Sun’s outer atmosphere that appears darker because there is less hot gas there
 coronal mass ejection (CME),a solar flare in which immense quantities of coronal material—mainly protons and electrons—are ejected at high speeds 500–1000 kilometers per second into interplanetary space
 cosmic rays,atomic nuclei, mostly protons, and electrons that are observed to strike Earth's atmosphere with very high energies
 cosmological principle,the assumption that, on the large scale, the universe at any given time is the same everywhere—isotropic and homogeneous
-crust,the outer layer of a differentiated,solid object, such as a planet or moon
+crater,a bowl-shaped structure that can be created by volcanism or an explosive impact; one of the main geologic structures on solid Solar System surfaces
 dark energy,an energy that is causing the expansion of the universe to accelerate; the source of this energy is not yet understood
 dark matter halo,the mass in the Milky Way that extends well beyond the boundary of the luminous stars to a distance of at least 200,000 light-years from the center of the Galaxy; although we deduce its existence from its gravity, the composition of this matter remains a mystery
 declination,the angular distance north or south of the celestial equator
@@ -96,7 +94,6 @@ expanding universe,the increase in distance between gravitationally unbound part
 extremophile,an organism (usually a microbe) that tolerates or even thrives under conditions that most of the life around us would consider hostile, such as very high or low temperature or acidity
 eyepiece,magnifying lens used to view the image produced by the objective lens or primary mirror of a telescope
 falsifiable,able to be disproven by experimental results
-fault,in geology, a crack or break in the crust of a planet along which slippage or movement can take place, accompanied by seismic activity
 filter,a type of window that absorbs certain colors of light while allowing others to pass through
 fission,breaking up of heavier atomic nuclei into lighter ones
 flyby,a spacecraft mission that flies past its target object
@@ -127,6 +124,7 @@ heat,the transfer of energy from one object to another due to the difference in 
 heliocentric model,the model of the Solar System with the Sun at the center and the planets, including Earth, orbiting around the Sun, Helios is the Greek proper name for the Sun
 helioseismology,study of pulsations or oscillations of the Sun in order to determine the characteristics of the solar interior
 helium flash,a nearly explosive ignition of helium in the triple-alpha process in the dense core of a red giant star
+hematite, am iron oxide mineral that forms in water
 Herbig-Haro HH object,luminous knots of gas in an area of star formation that are set to glow by jets of material from a protostar
 homogeneous,having a consistent and even distribution of matter that is the same everywhere
 horizon,a great circle on the celestial sphere 90° from the zenith or the circle around us where the dome of the sky meets Earth
@@ -174,7 +172,7 @@ M-type asteroid,M is for metallic, usually nickel-iron,their compositional diffe
 magnetic field,the region around magnetic poles where there is a magnetic influence
 magnetosphere,the region around a planet in which its intrinsic magnetic field dominates the interplanetary field carried by the solar wind; hence, the region within which charged particles can be trapped by the planetary magnetic field
 major axis,the maximum diameter of an ellipse
-mantle,the largest layer of Earth’s interior; lies between the crust and the core, made of rock with higher density that the crust
+
 mare,the dark areas on the near surface of the Moon that were once thought to be seas, but are now known to be basalt lava flows
 mass,the amount of matter in an object
 mass extinction,the sudden disappearance in the fossil record of a large number of species of life, to be replaced by fossils of new species in subsequent layers; mass extinctions are indicators of catastrophic changes in the environment, such as might be produced by a large impact on Earth
@@ -187,7 +185,6 @@ mechanics,the study of the motion of objects in nature
 melting point,the temperature that a solid converts to a liquid
 merger,a collision between galaxies of roughly comparable size that combine to form a single new structure
 meridian,a great circle on the terrestrial or celestial sphere that passes through the poles
-metamorphic rock,rock produced by physical and chemical alteration (without melting) under high temperature and pressure
 meteor,a small piece of solid matter that enters Earth’s atmosphere and burns up, popularly called a shooting star because it is seen as a small flash of light
 meteor shower, many meteors appearing to radiate from one point in the sky; produced when Earth passes through a cometary dust stream
 meteorite,a portion of a meteor that survives passage through the atmosphere and strikes the ground
@@ -245,7 +242,7 @@ planetary nebula,a shell of gas ejected by and expanding away from an extremely 
 planetary system,a group of smaller bodies (such as planets or asteroids) that orbit one or more stars
 planetesimal,an object from tens to hundreds of kilometers in diameter that formed in the solar nebula as an intermediate step between tiny grains and the larger planetary objects we see today; the comets and some asteroids may be leftover planetesimals
 plasma,a hot ionized gas
-plate tectonics,the motion of segments or plates of the outer layer of a planet over the underlying mantle
+plate tectonics,the concept that the Earth’s crust and upper mantle (lithosphere) is divided into a number of plates that move independently on the surface and interact with each other at their boundaries
 population I star,a star containing heavy elements; typically young and found in the disk
 population II star,a star with very low abundance of heavy elements; found throughout the Galaxy
 position,the location of an object in relation to a reference frame
@@ -293,8 +290,6 @@ scarp,a geologic structure with a very steep or vertical slope, such as a cliff
 science,knowledge that covers general truths or the operation of general laws, especially when acquired and tested by the scientific method
 scientific method,a method of research with defined steps that include experiments and careful observation
 scientific notation,rewriting very large or very small numbers as a product of a decimal number and an exponent with base 10
-sedimentary rock, rock formed by the deposition and cementing of fine grains of material from eroded rocks, the materials have usually been transported from their orignal location by wind or water
-seismic wave,a vibration that travels through the interior of Earth or any other object; on Earth, these are generally caused by earthquakes
 semi-major axis,half of the major axis of a conic section, such as an ellipse
 SETI,the search for extraterrestrial intelligence; usually applied to searches for radio signals from other civilizations
 sidereal day,Earth’s rotation period as defined by the positions of the stars in the sky or the time between successive passages of the same star through the meridian
@@ -362,7 +357,6 @@ visible,electromagnetic radiation with wavelengths of roughly 400–700 nanomete
 visual binary,a binary star in which the two components are telescopically resolved
 void,a region between clusters and superclusters of galaxies that appears relatively empty of galaxies
 volatile,a type of elements or molecules that can easily vaporize, volatility depends strongly on pressure and temperature conditions, can be used as a noun or an adjective
-volcano,a place where material from a planet’s mantle erupts on its surface
 volume,a measurement of the three-dimensional space that an object occupies
 wavelength,the distance from crest to crest or trough to trough in a wave
 weight,the force of gravity on an object; on Earth it is the mass of an object times the acceleration of gravity g
@@ -375,17 +369,39 @@ zodiac,a belt around the sky about 18° wide centered on the ecliptic
 granite,an intrusive igneous rock with high silica content
 magma,molten rock below the surface
 lava,molten rock above the surface
-basalt,an extrusive volcanic rock of with low silica content
+basalt,an igneous rock that is extrusive and volcanic with low silica content;makes up most of Earth’s oceanic crust and is found on other planets that have experienced extensive volcanic activity
 rock cycle,the series of processes through which rocks are transformed from one type to another
 intrusive,an igneous rock that has cooled slowly beneath the surface, from magma
 extrusive,igneous rock that cooled at surface, from lava
 sediments,unconsolidated particles of mineral or rock
-sedimentary rock,rock that has formed by the lithification of sediments
-metamorphic rock,the transformation of a parent rock into a new rock as a result of heat and pressure that leads to the formation of new minerals, or recrystallization of existing minerals, without melting
+sedimentary rock,rock that has formed by the lithification, or compaction and cementation, of sediments transported from its original location
+metamorphic rock,the transformation of a parent rock into a new rock as a result of heat and pressure that leads to the formation of new minerals, or recrystallization of existing minerals, without melting; its shape can also be deformed by pressure
 igneous rock, formed from the cooling and crystallization of molten rock, either magma or lava
-seismic wave,a wave produced by an earthquake that travels through rock, they can also be caused by impacts or detonations of explosives
+seismic wave,a wave, or vibration, produced by an earthquake that travels through rock, they can also be caused by impacts or detonations of explosives
 P wave,a seismic wave that is characterized by deformation of the rock in the same direction that the wave is propagating (compressional vibration)
 S wave,a seismic wave that is characterized by deformation of the rock transverse to the direction that the wave is propagating
-crust,the uppermost layer of the Earth, ranging in thickness from about 5 kilometres (in the oceans) to over 50 kilometres (on the continents)
-mantle,the middle layer of the Earth, dominated by iron and magnesium rich silicate minerals and extending for about 2900 kilometres from the base of the crust to the top of the core
-core,the metallic interior part of the Earth, extending from a depth of 2900 kilometres to the centre
+crust,the outer layer of a differentiated, solid object, such as a plate or moon; on Earth it ranges in thickness from about 5 km under the oceans to over 50 km on the continents
+mantle,a layer in a differentiated object that is between the crust and the core consisting of materials of intermediate density, more dense than the crust and less dense than the core; on Earth it is dominated by iron and magnesium rich silicate minerals and extends for about 2900 km from the base of the crust to the top of the core
+core,the central part of a differentiated, solid object, such as a planet or moon, consists of highest density material; on Earth the iron-nickel metallic layer extending from a depth of 2900 km to the center
+seismology,the study of seismic waves passing through the interior of a planet
+convergent,a plate boundary at which the two plates are moving towards each other
+divergent,a plate boundary at which the two plates are moving towards away from each other
+transform,a boundary between two plates that are moving horizontally with respect to each other
+hot spot, the surface area of volcanism and high heat flow above a mantle plume
+mantle plume,a plume of hot rock (not magma) that rises through the mantle (either from the base or from part way up) and reaches the surface where it spreads out and also leads to hot-spot volcanism
+fault,a boundary in rock or sediment along which displacement has taken place; movement can produce seismic activity
+normal fault,a non-vertical fault along which the hanging wall (upper surface) has moved down relative to the footwall
+reverse fault,a non-vertical fault along which the hanging wall (upper surface) has moved up relative to the footwall
+strike-slip fault,a fault that is characterized by motion that is close to horizontal and parallel to the strike direction of the fault
+composite volcano,also called a stratovolcano, a volcano that is constructed of alternating layers of pyroclastic debris and lava flows; they are produced by higher viscosity magma and result in explosive eruptions
+shield volcano,a low-profile volcano formed primarily from eruptions of low-viscosity mafic magma
+volcano,a place where molten material from a planet’s interior erupts on its surface building a mountain-like structure
+sea-floor spreading,the formation of new oceanic crust by volcanism at a divergent plate boundary
+subduction zone,the sloping region along which a tectonic plate descends into the mantle beneath another plate
+rift zone,divergent plate boundaries where volcanic activity forms new plate material; on Earth this can occur on continents or below the ocean
+lithosphere,the rigid outer part of the Earth, including the crust and the mantle down to a depth of about 100 kilometres
+mafic,silica poor (<45% SiO2) in the context of magma or igneous rock, leads to lower viscosity lava or magma
+felsic,silica rich (>65% SiO2) in the context of magma or igneous rock, leads to higher viscosity lava or magma
+stream,any body of flowing water
+drainage basin,the catchment area of a stream, including the area where all surface water drains into the stream
+dendritic,a pattern of drainage channels that resembles the branches in a tree

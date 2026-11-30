@@ -126,3 +126,7 @@ If `[AttributionInfo]` is `Intro Physics Park` set `<FigureAttribution>` to `<a 
 ### Chem1 Lower
 
 If `[AttributionInfo]` is `Chem1 Lower` set `<FigureAttribution>` to `<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" title="CC BY 4.0">CC BY 4.0</a>; <a href="https://www.sfu.ca/chemistry/department/faculty-staff/profiles/emeritus-and-retired-faculty/quantumdot.html" target="_blank" title="Stephen Lower">Stephen Lower</a> via <a href="https://chem.libretexts.org/Bookshelves/General_Chemistry/Chem1_(Lower)"  target="_blank" title="Chem1 Lower">Chem1 Lower</a>`
+
+### Geology Earle
+
+If `[AttributionInfo]` is `Geology Earle` set `<FigureAttribution>` to `<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" title="CC BY 4.0">CC BY 4.0</a>; <a href="https://opentextbc.ca/physicalgeology2ed/back-matter/about-the-author/" target="_blank" title="Steven Earle">Steven Earle</a> via <a href="https://opentextbc.ca/physicalgeology2ed/"  target="_blank" title="Physical Geology 2e">Physical Geology 2e</a>`
