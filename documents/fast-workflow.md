@@ -96,7 +96,6 @@ Ask for help!
   - check for highlighted text e74c3c  red
   - Headers - proper structure
   - edit text for clarity
-  
       
 - Figures
   - contextualize figures and tables. - write descriptions in text or in alternative text
