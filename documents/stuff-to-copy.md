@@ -20,6 +20,9 @@ Useful things to copy and paste
 
 ## Accessibility Disclaimer
 
+This resource may not be accessible to assistive technologies.
+These resources may not be accessible to assistive technologies.
+
 ## html_stuff
 
 </p> <p>
@@ -44,12 +47,12 @@ Useful things to copy and paste
 <li></li>
 <li></li>
 <li>
-        <ul>
-            <li></li>
-            <li></li>
-            <li></li>
-            <li></li>
-        </ul>
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
 </li>
 <li></li>
 </ul>
