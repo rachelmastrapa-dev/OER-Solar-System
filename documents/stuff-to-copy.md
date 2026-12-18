@@ -22,6 +22,7 @@ Useful things to copy and paste
 
 This resource may not be accessible to assistive technologies.
 These resources may not be accessible to assistive technologies.
+This video has no audio or captions.
 
 ## html_stuff
 
